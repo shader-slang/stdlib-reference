@@ -77,6 +77,9 @@ This function is equivalent to:
 for (int i = 0; i < N; i++)
     atomicAdd(dest[i], v[i]);
 ```
+When targeting HLSL with shader model 6.10, this lowers to <span class='code'>dx::linalg::InterlockedAccumulate</span>
+with its default alignment of 64 bytes, so the buffer base address plus <span class='code'><a href="coopvecreducesumaccumulate-47dg.html#decl-offset" class="code_param">offset</a></span> is expected to
+be 64-byte aligned.
 
 
 ## Availability and Requirements

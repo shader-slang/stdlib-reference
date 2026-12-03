@@ -118,6 +118,10 @@ for (int i = 0; i < M; i++)
 }
 ```
 
+When targeting HLSL with shader model 6.10, this lowers to the thread-scope
+<span class='code'>dx::linalg::Matrix::InterlockedAccumulate</span>, which uses its default alignment of 128 bytes, so
+the buffer base address plus <span class='code'><a href="coopvecouterproductaccumulate-47cj.html#decl-matrixOffset" class="code_param">matrixOffset</a></span> is expected to be 128-byte aligned.
+
 
 ## Availability and Requirements
 
