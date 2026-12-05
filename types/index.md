@@ -189,7 +189,7 @@ Slang's Standard Library defines the following types:
 - [extension cos : IForwardDifferentiable\<cos\<T\>\>](cos/index)
 - [extension cosh : IForwardDifferentiable\<cosh\<T\>\>](cosh/index)
 - [extension cross : IForwardDifferentiable\<cross\<T\>\>](cross/index)
-- [extension dadd : IBackwardDifferentiable\<DifferentialPair\<T\>\.dadd\>](dadd/index)
+- [extension dadd : IForwardDifferentiable\<DifferentialPair\<T\>\.dadd\>](dadd/index)
 - [extension degrees : IForwardDifferentiable\<degrees\<T\>\>](degrees/index)
 - [extension determinant : IForwardDifferentiable\<determinant\<T, N\>\>](determinant/index)
 - [extension distance : IForwardDifferentiable\<distance\<T, N\>\>](distance/index)
@@ -203,12 +203,12 @@ Slang's Standard Library defines the following types:
 - [extension fma : IForwardDifferentiable\<fma\<T, N\>\>](fma/index)
 - [extension fmod : IForwardDifferentiable\<fmod\<T, N\>\>](fmod/index)
 - [extension frac : IForwardDifferentiable\<frac\<T\>\>](frac/index)
-- [extension fwd\_diff : IForwardDifferentiable\<DifferentialPair\<T\>\.$init\.fwd\_diff\>](fwd_diff/index)
+- [extension fwd\_diff : IBackwardDifferentiable\<DifferentialPair\<T\>\.$init\.fwd\_diff\>](fwd_diff/index)
 - [extension get : IForwardDifferentiable\<CoopVec\<T, N\>\.operator\[\]\.get\>](get/index)
-- [extension init : IBackwardDifferentiable\<DifferentialPair\<T\>\.$init\>](init/index)
+- [extension init : IForwardDifferentiable\<DifferentialPair\<T\>\.$init\>](init/index)
 - [extension length : IForwardDifferentiable\<length\<T, N\>\>](length/index)
 - [extension lerp : IForwardDifferentiable\<lerp\<T, N\>\>](lerp/index)
-- [extension lit : IForwardDifferentiable\<lit\>](lit/index)
+- [extension lit : IBackwardDifferentiable\<lit\>](lit/index)
 - [extension load : IBackwardDifferentiable\<DiffTensorView\<T, A\>\.load\>](load/index)
 - [extension loadOnce : IBackwardDifferentiable\<DiffTensorView\<T, A\>\.loadOnce\>](loadonce-4/index)
 - [extension log : IForwardDifferentiable\<log\<T\>\>](log/index)
@@ -218,8 +218,8 @@ Slang's Standard Library defines the following types:
 - [extension max : IForwardDifferentiable\<max\<T, N\>\>](max/index)
 - [extension min : IForwardDifferentiable\<min\<T, N\>\>](min/index)
 - [extension mod : IForwardDifferentiable\<vector\<T,N\>\.mod\>](mod/index)
-- [extension mul : IForwardDifferentiable\<vector\<T,N\>\.mul\>](mul/index)
-- [extension neg : IForwardDifferentiable\<vector\<T,N\>\.neg\>](neg/index)
+- [extension mul : IBackwardDifferentiable\<vector\<T,N\>\.mul\>](mul/index)
+- [extension neg : IBackwardDifferentiable\<vector\<T,N\>\.neg\>](neg/index)
 - [extension normalize : IForwardDifferentiable\<normalize\<T, N\>\>](normalize/index)
 - [extension pow : IForwardDifferentiable\<pow\<T, N\>\>](pow/index)
 - [extension radians : IForwardDifferentiable\<radians\<T\>\>](radians/index)
@@ -327,7 +327,7 @@ extension copysign : IForwardDifferentiable<copysign<T>> <copysign/index>
 extension cos : IForwardDifferentiable<cos<T>> <cos/index>
 extension cosh : IForwardDifferentiable<cosh<T>> <cosh/index>
 extension cross : IForwardDifferentiable<cross<T>> <cross/index>
-extension dadd : IBackwardDifferentiable<DifferentialPair<T>.dadd> <dadd/index>
+extension dadd : IForwardDifferentiable<DifferentialPair<T>.dadd> <dadd/index>
 extension degrees : IForwardDifferentiable<degrees<T>> <degrees/index>
 extension determinant : IForwardDifferentiable<determinant<T, N>> <determinant/index>
 extension distance : IForwardDifferentiable<distance<T, N>> <distance/index>
@@ -340,9 +340,9 @@ extension exp2 : IForwardDifferentiable<exp2<T>> <exp2/index>
 extension fma : IForwardDifferentiable<fma<T, N>> <fma/index>
 extension fmod : IForwardDifferentiable<fmod<T, N>> <fmod/index>
 extension frac : IForwardDifferentiable<frac<T>> <frac/index>
-extension fwd_diff : IForwardDifferentiable<DifferentialPair<T>.$init.fwd_diff> <fwd_diff/index>
+extension fwd_diff : IBackwardDifferentiable<DifferentialPair<T>.$init.fwd_diff> <fwd_diff/index>
 extension get : IForwardDifferentiable<CoopVec<T, N>.operator[].get> <get/index>
-extension init : IBackwardDifferentiable<DifferentialPair<T>.$init> <init/index>
+extension init : IForwardDifferentiable<DifferentialPair<T>.$init> <init/index>
 extension length : IForwardDifferentiable<length<T, N>> <length/index>
 extension lerp : IForwardDifferentiable<lerp<T, N>> <lerp/index>
 extension load : IBackwardDifferentiable<DiffTensorView<T, A>.load> <load/index>
@@ -354,8 +354,8 @@ extension mad : IForwardDifferentiable<mad<T, N>> <mad/index>
 extension max : IForwardDifferentiable<max<T, N>> <max/index>
 extension min : IForwardDifferentiable<min<T, N>> <min/index>
 extension mod : IForwardDifferentiable<vector<T,N>.mod> <mod/index>
-extension mul : IForwardDifferentiable<vector<T,N>.mul> <mul/index>
-extension neg : IForwardDifferentiable<vector<T,N>.neg> <neg/index>
+extension mul : IBackwardDifferentiable<vector<T,N>.mul> <mul/index>
+extension neg : IBackwardDifferentiable<vector<T,N>.neg> <neg/index>
 extension normalize : IForwardDifferentiable<normalize<T, N>> <normalize/index>
 extension pow : IForwardDifferentiable<pow<T, N>> <pow/index>
 extension radians : IForwardDifferentiable<radians<T>> <radians/index>

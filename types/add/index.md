@@ -15,7 +15,7 @@ layout: stdlib-reference
 
 ## Methods
 
-* fwd\_diff
+* [fwd\_diff](fwd_diff)
 * apply\_bwd
 * bwd\_diff
 * remat
@@ -41,5 +41,6 @@ layout: stdlib-reference
 :hidden:
 
  <>
+fwd_diff <fwd_diff>
 ```
 RTD-TOC-END -->
