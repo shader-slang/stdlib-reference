@@ -1,5 +1,5 @@
-documented pages: 797
-undocumented pages: 1011(55.9%)
+documented pages: 798
+undocumented pages: 1010(55.9%)
 
 IArray<T>.subscript
 IBackwardDifferentiable<FType>
@@ -964,7 +964,6 @@ WaveMultiSum<T>
 WavePrefixBitAnd<T>
 WavePrefixBitOr<T>
 WavePrefixBitXor<T>
-WavePrefixCountBits
 WavePrefixProduct<T>
 WavePrefixSum<T>
 WaveReadLaneAt<T>

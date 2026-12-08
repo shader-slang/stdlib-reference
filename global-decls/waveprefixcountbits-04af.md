@@ -6,6 +6,7 @@ layout: stdlib-reference
 
 ## Description
 
+Returns the number of active lanes with a lower lane index whose <span class='code'><a href="waveprefixcountbits-04af.html#decl-value" class="code_param">value</a></span> is true.
 
 
 
@@ -32,6 +33,9 @@ Available in all stages.
 Available in all stages.
 
 #### cuda
+Available in all stages.
+
+#### metal
 Available in all stages.
 
 #### spirv
