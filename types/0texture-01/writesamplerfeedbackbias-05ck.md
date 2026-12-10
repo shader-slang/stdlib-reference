@@ -102,7 +102,10 @@ Defined for the following targets:
 #### hlsl
 Available in all stages.
 
-#### cpp
+#### cpu_kernel_cpp
+Available in all stages.
+
+#### cpu_host_cpp
 Available in all stages.
 
 

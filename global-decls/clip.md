@@ -47,7 +47,10 @@ Available in `fragment` stage only.
 #### glsl
 Available in `fragment` stage only.
 
-#### cpp
+#### cpu_kernel_cpp
+Available in `fragment` stage only.
+
+#### cpu_host_cpp
 Available in `fragment` stage only.
 
 #### cuda

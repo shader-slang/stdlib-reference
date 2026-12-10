@@ -86,7 +86,10 @@ Available in all stages.
 #### glsl
 Available in all stages.
 
-#### cpp
+#### cpu_kernel_cpp
+Available in all stages.
+
+#### cpu_host_cpp
 Available in all stages.
 
 #### cuda
@@ -115,7 +118,10 @@ Available in all stages.
 #### glsl
 Available in all stages.
 
-#### cpp
+#### cpu_kernel_cpp
+Available in all stages.
+
+#### cpu_host_cpp
 Available in all stages.
 
 #### cuda

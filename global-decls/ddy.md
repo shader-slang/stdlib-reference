@@ -59,7 +59,10 @@ Available in stages: `amplification`, `fragment`, `compute`, `mesh`, `miss`, `ca
 #### glsl
 Available in stages: `amplification`, `fragment`, `compute`, `mesh`, `miss`, `callable`, `closesthit`, `anyhit`, `raygen`, `intersection`.
 
-#### cpp
+#### cpu_kernel_cpp
+Available in `fragment` stage only.
+
+#### cpu_host_cpp
 Available in `fragment` stage only.
 
 #### cuda

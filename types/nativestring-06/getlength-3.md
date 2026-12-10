@@ -21,7 +21,10 @@ layout: stdlib-reference
 
 Defined for the following targets:
 
-#### cpp
+#### cpu_kernel_cpp
+Available in all stages.
+
+#### cpu_host_cpp
 Available in all stages.
 
 #### llvm

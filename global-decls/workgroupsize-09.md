@@ -30,7 +30,10 @@ Available in stages: `compute`, `mesh`, `amplification`.
 #### c
 Available in `compute` stage only.
 
-#### cpp
+#### cpu_kernel_cpp
+Available in `compute` stage only.
+
+#### cpu_host_cpp
 Available in `compute` stage only.
 
 #### cuda

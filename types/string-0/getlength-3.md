@@ -22,7 +22,10 @@ int64_t <a href="index.html" class="code_type">String</a>.<a href="getlength-3.h
 
 Defined for the following targets:
 
-#### cpp
+#### cpu_kernel_cpp
+Available in all stages.
+
+#### cpu_host_cpp
 Available in all stages.
 
 
