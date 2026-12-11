@@ -195,7 +195,7 @@ Slang's Standard Library defines the following types:
 - [extension distance : IForwardDifferentiable\<distance\<T, N\>\>](distance/index)
 - [extension div : IBackwardDifferentiable\<vector\<T,N\>\.div\>](div/index)
 - [extension dot : IForwardDifferentiable\<dot\<T, N\>\>](dot/index)
-- [extension dst : IForwardDifferentiable\<dst\<T\>\>](dst/index)
+- [extension dst : IBackwardDifferentiable\<dst\<T\>\>](dst/index)
 - [extension dzero : IForwardDifferentiable\<DifferentialPair\<T\>\.dzero\>](dzero/index)
 - [extension exp : IForwardDifferentiable\<exp\<T\>\>](exp/index)
 - [extension exp10 : IForwardDifferentiable\<exp10\<T\>\>](exp10/index)
@@ -208,7 +208,7 @@ Slang's Standard Library defines the following types:
 - [extension init : IForwardDifferentiable\<DifferentialPair\<T\>\.$init\>](init/index)
 - [extension length : IForwardDifferentiable\<length\<T, N\>\>](length/index)
 - [extension lerp : IForwardDifferentiable\<lerp\<T, N\>\>](lerp/index)
-- [extension lit : IBackwardDifferentiable\<lit\>](lit/index)
+- [extension lit : IForwardDifferentiable\<lit\>](lit/index)
 - [extension load : IBackwardDifferentiable\<DiffTensorView\<T, A\>\.load\>](load/index)
 - [extension loadOnce : IBackwardDifferentiable\<DiffTensorView\<T, A\>\.loadOnce\>](loadonce-4/index)
 - [extension log : IForwardDifferentiable\<log\<T\>\>](log/index)
@@ -228,7 +228,7 @@ Slang's Standard Library defines the following types:
 - [extension refract : IForwardDifferentiable\<refract\<T, N\>\>](refract/index)
 - [extension rsqrt : IForwardDifferentiable\<rsqrt\<T\>\>](rsqrt/index)
 - [extension saturate : IForwardDifferentiable\<saturate\<T\>\>](saturate/index)
-- [extension scale : IBackwardDifferentiable\<vector\<T,N\>\.scale\<T1\>\>](scale/index)
+- [extension scale : IForwardDifferentiable\<vector\<T,N\>\.scale\<T1\>\>](scale/index)
 - [extension set : IForwardDifferentiable\<CoopVec\<T, N\>\.operator\[\]\.set\>](set/index)
 - [extension sin : IForwardDifferentiable\<sin\<T\>\>](sin/index)
 - [extension sincos : IForwardDifferentiable\<sincos\<T\>\>](sincos/index)
@@ -364,7 +364,7 @@ extension reflect : IForwardDifferentiable<reflect<T, N>> <reflect/index>
 extension refract : IForwardDifferentiable<refract<T, N>> <refract/index>
 extension rsqrt : IForwardDifferentiable<rsqrt<T>> <rsqrt/index>
 extension saturate : IForwardDifferentiable<saturate<T>> <saturate/index>
-extension scale : IBackwardDifferentiable<vector<T,N>.scale<T1>> <scale/index>
+extension scale : IForwardDifferentiable<vector<T,N>.scale<T1>> <scale/index>
 extension set : IForwardDifferentiable<CoopVec<T, N>.operator[].set> <set/index>
 extension sin : IForwardDifferentiable<sin<T>> <sin/index>
 extension sinh : IForwardDifferentiable<sinh<T>> <sinh/index>
