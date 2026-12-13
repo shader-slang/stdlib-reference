@@ -189,11 +189,11 @@ Slang's Standard Library defines the following types:
 - [extension cos : IForwardDifferentiable\<cos\<T\>\>](cos/index)
 - [extension cosh : IForwardDifferentiable\<cosh\<T\>\>](cosh/index)
 - [extension cross : IForwardDifferentiable\<cross\<T\>\>](cross/index)
-- [extension dadd : IForwardDifferentiable\<DifferentialPair\<T\>\.dadd\>](dadd/index)
+- [extension dadd : IBackwardDifferentiable\<DifferentialPair\<T\>\.dadd\>](dadd/index)
 - [extension degrees : IForwardDifferentiable\<degrees\<T\>\>](degrees/index)
 - [extension determinant : IForwardDifferentiable\<determinant\<T, N\>\>](determinant/index)
 - [extension distance : IForwardDifferentiable\<distance\<T, N\>\>](distance/index)
-- [extension div : IBackwardDifferentiable\<vector\<T,N\>\.div\>](div/index)
+- [extension div : IForwardDifferentiable\<vector\<T,N\>\.div\>](div/index)
 - [extension dot : IForwardDifferentiable\<dot\<T, N\>\>](dot/index)
 - [extension dst : IBackwardDifferentiable\<dst\<T\>\>](dst/index)
 - [extension dzero : IForwardDifferentiable\<DifferentialPair\<T\>\.dzero\>](dzero/index)
@@ -205,10 +205,10 @@ Slang's Standard Library defines the following types:
 - [extension frac : IForwardDifferentiable\<frac\<T\>\>](frac/index)
 - [extension fwd\_diff : IBackwardDifferentiable\<DifferentialPair\<T\>\.$init\.fwd\_diff\>](fwd_diff/index)
 - [extension get : IForwardDifferentiable\<CoopVec\<T, N\>\.operator\[\]\.get\>](get/index)
-- [extension init : IForwardDifferentiable\<DifferentialPair\<T\>\.$init\>](init/index)
+- [extension init : IBackwardDifferentiable\<DifferentialPair\<T\>\.$init\>](init/index)
 - [extension length : IForwardDifferentiable\<length\<T, N\>\>](length/index)
 - [extension lerp : IForwardDifferentiable\<lerp\<T, N\>\>](lerp/index)
-- [extension lit : IForwardDifferentiable\<lit\>](lit/index)
+- [extension lit : IBackwardDifferentiable\<lit\>](lit/index)
 - [extension load : IBackwardDifferentiable\<DiffTensorView\<T, A\>\.load\>](load/index)
 - [extension loadOnce : IBackwardDifferentiable\<DiffTensorView\<T, A\>\.loadOnce\>](loadonce-4/index)
 - [extension log : IForwardDifferentiable\<log\<T\>\>](log/index)
@@ -217,8 +217,8 @@ Slang's Standard Library defines the following types:
 - [extension mad : IForwardDifferentiable\<mad\<T, N\>\>](mad/index)
 - [extension max : IForwardDifferentiable\<max\<T, N\>\>](max/index)
 - [extension min : IForwardDifferentiable\<min\<T, N\>\>](min/index)
-- [extension mod : IForwardDifferentiable\<vector\<T,N\>\.mod\>](mod/index)
-- [extension mul : IBackwardDifferentiable\<vector\<T,N\>\.mul\>](mul/index)
+- [extension mod : IBackwardDifferentiable\<vector\<T,N\>\.mod\>](mod/index)
+- [extension mul : IForwardDifferentiable\<vector\<T,N\>\.mul\>](mul/index)
 - [extension neg : IBackwardDifferentiable\<vector\<T,N\>\.neg\>](neg/index)
 - [extension normalize : IForwardDifferentiable\<normalize\<T, N\>\>](normalize/index)
 - [extension pow : IForwardDifferentiable\<pow\<T, N\>\>](pow/index)
@@ -228,7 +228,7 @@ Slang's Standard Library defines the following types:
 - [extension refract : IForwardDifferentiable\<refract\<T, N\>\>](refract/index)
 - [extension rsqrt : IForwardDifferentiable\<rsqrt\<T\>\>](rsqrt/index)
 - [extension saturate : IForwardDifferentiable\<saturate\<T\>\>](saturate/index)
-- [extension scale : IForwardDifferentiable\<vector\<T,N\>\.scale\<T1\>\>](scale/index)
+- [extension scale : IBackwardDifferentiable\<vector\<T,N\>\.scale\<T1\>\>](scale/index)
 - [extension set : IForwardDifferentiable\<CoopVec\<T, N\>\.operator\[\]\.set\>](set/index)
 - [extension sin : IForwardDifferentiable\<sin\<T\>\>](sin/index)
 - [extension sincos : IForwardDifferentiable\<sincos\<T\>\>](sincos/index)
@@ -236,7 +236,7 @@ Slang's Standard Library defines the following types:
 - [extension sqrt : IForwardDifferentiable\<sqrt\<T\>\>](sqrt/index)
 - [extension store : IBackwardDifferentiable\<DiffTensorView\<T, A\>\.store\>](store/index)
 - [extension storeOnce : IBackwardDifferentiable\<DiffTensorView\<T, A\>\.storeOnce\>](storeonce-5/index)
-- [extension sub : IForwardDifferentiable\<vector\<T,N\>\.sub\>](sub/index)
+- [extension sub : IBackwardDifferentiable\<vector\<T,N\>\.sub\>](sub/index)
 - [extension tan : IForwardDifferentiable\<tan\<T\>\>](tan/index)
 - [extension tanh : IForwardDifferentiable\<tanh\<T\>\>](tanh/index)
 - [extension toFloat : IBackwardDifferentiable\<vector\<T,N\>\.toFloat\>](tofloat-2/index)
@@ -327,11 +327,11 @@ extension copysign : IForwardDifferentiable<copysign<T>> <copysign/index>
 extension cos : IForwardDifferentiable<cos<T>> <cos/index>
 extension cosh : IForwardDifferentiable<cosh<T>> <cosh/index>
 extension cross : IForwardDifferentiable<cross<T>> <cross/index>
-extension dadd : IForwardDifferentiable<DifferentialPair<T>.dadd> <dadd/index>
+extension dadd : IBackwardDifferentiable<DifferentialPair<T>.dadd> <dadd/index>
 extension degrees : IForwardDifferentiable<degrees<T>> <degrees/index>
 extension determinant : IForwardDifferentiable<determinant<T, N>> <determinant/index>
 extension distance : IForwardDifferentiable<distance<T, N>> <distance/index>
-extension div : IBackwardDifferentiable<vector<T,N>.div> <div/index>
+extension div : IForwardDifferentiable<vector<T,N>.div> <div/index>
 extension dot : IForwardDifferentiable<dot<T, N>> <dot/index>
 extension dzero : IForwardDifferentiable<DifferentialPair<T>.dzero> <dzero/index>
 extension exp : IForwardDifferentiable<exp<T>> <exp/index>
@@ -342,7 +342,7 @@ extension fmod : IForwardDifferentiable<fmod<T, N>> <fmod/index>
 extension frac : IForwardDifferentiable<frac<T>> <frac/index>
 extension fwd_diff : IBackwardDifferentiable<DifferentialPair<T>.$init.fwd_diff> <fwd_diff/index>
 extension get : IForwardDifferentiable<CoopVec<T, N>.operator[].get> <get/index>
-extension init : IForwardDifferentiable<DifferentialPair<T>.$init> <init/index>
+extension init : IBackwardDifferentiable<DifferentialPair<T>.$init> <init/index>
 extension length : IForwardDifferentiable<length<T, N>> <length/index>
 extension lerp : IForwardDifferentiable<lerp<T, N>> <lerp/index>
 extension load : IBackwardDifferentiable<DiffTensorView<T, A>.load> <load/index>
@@ -353,8 +353,8 @@ extension log2 : IForwardDifferentiable<log2<T>> <log2/index>
 extension mad : IForwardDifferentiable<mad<T, N>> <mad/index>
 extension max : IForwardDifferentiable<max<T, N>> <max/index>
 extension min : IForwardDifferentiable<min<T, N>> <min/index>
-extension mod : IForwardDifferentiable<vector<T,N>.mod> <mod/index>
-extension mul : IBackwardDifferentiable<vector<T,N>.mul> <mul/index>
+extension mod : IBackwardDifferentiable<vector<T,N>.mod> <mod/index>
+extension mul : IForwardDifferentiable<vector<T,N>.mul> <mul/index>
 extension neg : IBackwardDifferentiable<vector<T,N>.neg> <neg/index>
 extension normalize : IForwardDifferentiable<normalize<T, N>> <normalize/index>
 extension pow : IForwardDifferentiable<pow<T, N>> <pow/index>
@@ -364,14 +364,14 @@ extension reflect : IForwardDifferentiable<reflect<T, N>> <reflect/index>
 extension refract : IForwardDifferentiable<refract<T, N>> <refract/index>
 extension rsqrt : IForwardDifferentiable<rsqrt<T>> <rsqrt/index>
 extension saturate : IForwardDifferentiable<saturate<T>> <saturate/index>
-extension scale : IForwardDifferentiable<vector<T,N>.scale<T1>> <scale/index>
+extension scale : IBackwardDifferentiable<vector<T,N>.scale<T1>> <scale/index>
 extension set : IForwardDifferentiable<CoopVec<T, N>.operator[].set> <set/index>
 extension sin : IForwardDifferentiable<sin<T>> <sin/index>
 extension sinh : IForwardDifferentiable<sinh<T>> <sinh/index>
 extension sqrt : IForwardDifferentiable<sqrt<T>> <sqrt/index>
 extension store : IBackwardDifferentiable<DiffTensorView<T, A>.store> <store/index>
 extension storeOnce : IBackwardDifferentiable<DiffTensorView<T, A>.storeOnce> <storeonce-5/index>
-extension sub : IForwardDifferentiable<vector<T,N>.sub> <sub/index>
+extension sub : IBackwardDifferentiable<vector<T,N>.sub> <sub/index>
 extension tan : IForwardDifferentiable<tan<T>> <tan/index>
 extension tanh : IForwardDifferentiable<tanh<T>> <tanh/index>
 extension toFloat : IBackwardDifferentiable<vector<T,N>.toFloat> <tofloat-2/index>
