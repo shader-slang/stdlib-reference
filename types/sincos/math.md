@@ -11,8 +11,6 @@ This category contains the following declarations:
 
 #### [sincos\<T\>\.apply\_bwd](apply_bwd)
 
-#### [sincos\<T\>\.remat](remat)
-
 
 <!-- RTD-TOC-START
 ```{toctree}
@@ -22,6 +20,5 @@ This category contains the following declarations:
 BwdCallable <bwdcallable-03>
 MinimalContext <minimalcontext-07>
 apply_bwd <apply_bwd>
-remat <remat>
 ```
 RTD-TOC-END -->

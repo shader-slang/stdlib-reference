@@ -100,6 +100,7 @@ Slang's Standard Library defines the following attributes:
 - [vk\_binding](vk_binding)
 - [vk\_constant\_id](vk_constant_id)
 - [vk\_image\_format](vk_image_format)
+- [vk\_invariant](vk_invariant)
 - [vk\_location](vk_location)
 - [vk\_offset](vk_offset)
 - [vk\_push\_constant](vk_push_constant)
@@ -207,6 +208,7 @@ unroll <unroll>
 vk_binding <vk_binding>
 vk_constant_id <vk_constant_id>
 vk_image_format <vk_image_format>
+vk_invariant <vk_invariant>
 vk_location <vk_location>
 vk_offset <vk_offset>
 vk_push_constant <vk_push_constant>
