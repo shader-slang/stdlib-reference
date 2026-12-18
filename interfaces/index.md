@@ -22,6 +22,7 @@ Slang's Standard Library defines the following interfaces:
 - [IDifferentiableFunc](idifferentiablefunc-01f/index)
 - [IDifferentiableMutatingFunc](idifferentiablemutatingfunc-01fn/index)
 - [IDifferentiablePtrType](idifferentiableptrtype-01fi/index)
+- [IEnumerable](ienumerable-01/index)
 - [IFloat](ifloat-01/index)
 - [IFloatingPointCoopElement](ifloatingpointcoopelement-019ei/index)
 - [IForwardDifferentiable](iforwarddifferentiable-018/index)
@@ -64,6 +65,7 @@ IDifferentiableArithmetic <idifferentiablearithmetic-01f/index>
 IDifferentiableFunc <idifferentiablefunc-01f/index>
 IDifferentiableMutatingFunc <idifferentiablemutatingfunc-01fn/index>
 IDifferentiablePtrType <idifferentiableptrtype-01fi/index>
+IEnumerable <ienumerable-01/index>
 IFloat <ifloat-01/index>
 IFloatingPointCoopElement <ifloatingpointcoopelement-019ei/index>
 IForwardDifferentiable <iforwarddifferentiable-018/index>

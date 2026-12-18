@@ -4,7 +4,7 @@ layout: stdlib-reference
 
 # struct Array\<T, int N\>
 
-*Conforms to:* [IRWArray](../../interfaces/irwarray-0123/index.html)\<[T](../../interfaces/irwarray-0123/index.html#typeparam-T)\>
+*Conforms to:* [IRWArray](../../interfaces/irwarray-0123/index.html)\<[T](../../interfaces/irwarray-0123/index.html#typeparam-T)\>, [IEnumerable](../../interfaces/ienumerable-01/index.html)\<[T](../../interfaces/ienumerable-01/index.html#typeparam-T)\>
 
 *Conditionally conforms to:* [IDifferentiable](../../interfaces/idifferentiable-01/index.html), [IDifferentiablePtrType](../../interfaces/idifferentiableptrtype-01fi/index.html)
 
@@ -16,6 +16,8 @@ layout: stdlib-reference
 ## Methods
 
 * [getCount](getcount-3)
+* [makeCursor](makecursor-4)
+* [readAndMoveNext](readandmovenext-47b)
 * [dzero](dzero)
 * [dadd](dadd)
 
@@ -35,9 +37,12 @@ layout: stdlib-reference
 :titlesonly:
 :hidden:
 
+Cursor <cursor-0>
 Differential <differential-0>
 dadd <dadd>
 dzero <dzero>
 getCount <getcount-3>
+makeCursor <makecursor-4>
+readAndMoveNext <readandmovenext-47b>
 ```
 RTD-TOC-END -->

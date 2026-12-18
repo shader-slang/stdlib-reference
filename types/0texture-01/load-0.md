@@ -308,12 +308,6 @@ Available in all stages.
 #### glsl
 Available in all stages.
 
-#### cpu_kernel_cpp
-Available in all stages.
-
-#### cpu_host_cpp
-Available in all stages.
-
 #### metal
 Available in all stages.
 
@@ -332,12 +326,6 @@ Defined for the following targets:
 Available in all stages.
 
 #### glsl
-Available in all stages.
-
-#### cpu_kernel_cpp
-Available in all stages.
-
-#### cpu_host_cpp
 Available in all stages.
 
 #### wgsl
