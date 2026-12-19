@@ -11,7 +11,7 @@ Associate a root signature with a function declaration.
 
 ## Fields
 
-####  <a id="decl-value"></a>[value](value.html) : [String](../string-0/index.html)
+####  <a id="decl-value"></a>[value](value.html) : [String](../string-0/index.html) =\.\.\.
 
 ## Methods
 

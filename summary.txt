@@ -1,5 +1,5 @@
-documented pages: 805
-undocumented pages: 1011(55.7%)
+documented pages: 807
+undocumented pages: 1017(55.8%)
 
 IArray<T>.subscript
 IBackwardDifferentiable<FType>
@@ -271,7 +271,6 @@ SamplerState.kind
 ScalarDataLayout
 Std140DataLayout
 Std430DataLayout
-String.init
 StructuredBuffer<T, L>.Handle
 StructuredBuffer<T, L>.descriptorAccess
 StructuredBuffer<T, L>.getCount
@@ -420,25 +419,25 @@ abs<T>.BwdCallable
 abs<T>.MinimalContext
 abs<T>.apply_bwd
 abs<T>.bwd_diff
-abs<T>.fwd_diff
 abs<T>.remat
 <T>
 acos<T>.BwdCallable
 acos<T>.MinimalContext
 acos<T>.apply_bwd
 acos<T>.bwd_diff
+acos<T>.fwd_diff
 acos<T>.remat
 <T>
 acosh<T>.BwdCallable
 acosh<T>.MinimalContext
 acosh<T>.apply_bwd
 acosh<T>.bwd_diff
+acosh<T>.fwd_diff
 acosh<T>.remat
 <T, int N>
 CoopVec<T, N>.add.
 vector<T,N>.add.BwdCallable
 vector<T,N>.add.MinimalContext
-vector<T,N>.add.apply_bwd
 vector<T,N>.add.fwd_diff
 vector<T,N>.add.remat
 <T>
@@ -446,7 +445,6 @@ asin<T>.BwdCallable
 asin<T>.MinimalContext
 asin<T>.apply_bwd
 asin<T>.bwd_diff
-asin<T>.fwd_diff
 asin<T>.remat
 <T>
 asinh<T>.BwdCallable
@@ -461,20 +459,19 @@ atan<T>.BwdCallable
 atan<T>.MinimalContext
 atan<T>.apply_bwd
 atan<T>.bwd_diff
-atan<T>.fwd_diff
 atan<T>.remat
 <T, int N>
 atan2<T, N>.BwdCallable
 atan2<T, N>.MinimalContext
 atan2<T, N>.apply_bwd
 atan2<T, N>.bwd_diff
-atan2<T, N>.fwd_diff
 atan2<T, N>.remat
 <T>
 atanh<T>.BwdCallable
 atanh<T>.MinimalContext
 atanh<T>.apply_bwd
 atanh<T>.bwd_diff
+atanh<T>.fwd_diff
 atanh<T>.remat
 <T, int N>
 clamp<T, N>.BwdCallable
@@ -502,14 +499,12 @@ cosh<T>.BwdCallable
 cosh<T>.MinimalContext
 cosh<T>.apply_bwd
 cosh<T>.bwd_diff
-cosh<T>.fwd_diff
 cosh<T>.remat
 <T>
 cross<T>.BwdCallable
 cross<T>.MinimalContext
 cross<T>.apply_bwd
 cross<T>.bwd_diff
-cross<T>.fwd_diff
 cross<T>.remat
 <T>
 DifferentialPair<T>.dadd.BwdCallable
@@ -529,6 +524,7 @@ determinant<T, N>.BwdCallable
 determinant<T, N>.MinimalContext
 determinant<T, N>.apply_bwd
 determinant<T, N>.bwd_diff
+determinant<T, N>.fwd_diff
 determinant<T, N>.remat
 <T, int N>
 distance<T, N>.BwdCallable
@@ -539,8 +535,10 @@ distance<T, N>.fwd_diff
 distance<T, N>.remat
 <T, int N>
 CoopVec<T, N>.div.
-vector<T,N>.div.BwdCallable
 vector<T,N>.div.MinimalContext
+vector<T,N>.div.apply_bwd
+vector<T,N>.div.fwd_diff
+vector<T,N>.div.remat
 <T, int N>
 dot<T, N>.BwdCallable
 dot<T, N>.MinimalContext
@@ -549,8 +547,6 @@ dot<T, N>.bwd_diff
 dot<T, N>.fwd_diff
 dot<T, N>.remat
 <T>
-DifferentialPair<T>.dzero.BwdCallable
-DifferentialPair<T>.dzero.MinimalContext
 DifferentialPair<T>.dzero.apply_bwd
 DifferentialPair<T>.dzero.fwd_diff
 DifferentialPair<T>.dzero.remat
@@ -589,6 +585,7 @@ fmod<T, N>.BwdCallable
 fmod<T, N>.MinimalContext
 fmod<T, N>.apply_bwd
 fmod<T, N>.bwd_diff
+fmod<T, N>.fwd_diff
 fmod<T, N>.remat
 <T>
 frac<T>.BwdCallable
@@ -608,7 +605,6 @@ length<T, N>.BwdCallable
 length<T, N>.MinimalContext
 length<T, N>.apply_bwd
 length<T, N>.bwd_diff
-length<T, N>.fwd_diff
 length<T, N>.remat
 <T, int N>
 lerp<T, N>.BwdCallable
@@ -617,10 +613,14 @@ lerp<T, N>.apply_bwd
 lerp<T, N>.bwd_diff
 lerp<T, N>.remat
 <T, A>
+DiffTensorView<T, A>.load.BwdCallable
+DiffTensorView<T, A>.load.MinimalContext
 DiffTensorView<T, A>.load.apply_bwd
+DiffTensorView<T, A>.load.bwd_diff
 DiffTensorView<T, A>.load.fwd_diff
+DiffTensorView<T, A>.load.remat
 <T, A>
-DiffTensorView<T, A>.loadOnce.BwdCallable
+DiffTensorView<T, A>.loadOnce.bwd_diff
 DiffTensorView<T, A>.loadOnce.fwd_diff
 DiffTensorView<T, A>.loadOnce.remat
 <T>
@@ -636,6 +636,7 @@ log10<T>.BwdCallable
 log10<T>.MinimalContext
 log10<T>.apply_bwd
 log10<T>.bwd_diff
+log10<T>.fwd_diff
 log10<T>.remat
 <T>
 log2<T, N>.
@@ -661,15 +662,19 @@ min<T, N>.BwdCallable
 min<T, N>.MinimalContext
 min<T, N>.apply_bwd
 min<T, N>.bwd_diff
-min<T, N>.fwd_diff
 min<T, N>.remat
 <T, int N>
 vector<T,N>.mod.BwdCallable
+vector<T,N>.mod.MinimalContext
+vector<T,N>.mod.apply_bwd
 vector<T,N>.mod.fwd_diff
-vector<T,N>.mod.remat
 <T, int N>
 CoopVec<T, N>.mul.
+vector<T,N>.mul.BwdCallable
+vector<T,N>.mul.MinimalContext
+vector<T,N>.mul.apply_bwd
 vector<T,N>.mul.fwd_diff
+vector<T,N>.mul.remat
 <T, int N>
 CoopVec<T, N>.neg.
 vector<T,N>.neg.BwdCallable
@@ -682,6 +687,7 @@ normalize<T, N>.BwdCallable
 normalize<T, N>.MinimalContext
 normalize<T, N>.apply_bwd
 normalize<T, N>.bwd_diff
+normalize<T, N>.fwd_diff
 normalize<T, N>.remat
 <T, int N>
 pow<T, N>.BwdCallable
@@ -694,6 +700,7 @@ radians<T>.BwdCallable
 radians<T>.MinimalContext
 radians<T>.apply_bwd
 radians<T>.bwd_diff
+radians<T>.fwd_diff
 radians<T>.remat
 <T>
 rcp<T>.BwdCallable
@@ -706,7 +713,6 @@ reflect<T, N>.BwdCallable
 reflect<T, N>.MinimalContext
 reflect<T, N>.apply_bwd
 reflect<T, N>.bwd_diff
-reflect<T, N>.fwd_diff
 reflect<T, N>.remat
 <T, int N>
 refract<T, N>.BwdCallable
@@ -754,6 +760,7 @@ sinh<T>.BwdCallable
 sinh<T>.MinimalContext
 sinh<T>.apply_bwd
 sinh<T>.bwd_diff
+sinh<T>.fwd_diff
 sinh<T>.remat
 <T>
 sqrt<T>.BwdCallable
@@ -765,10 +772,10 @@ sqrt<T>.remat
 DiffTensorView<T, A>.store.BwdCallable
 DiffTensorView<T, A>.store.MinimalContext
 DiffTensorView<T, A>.store.apply_bwd
-DiffTensorView<T, A>.store.bwd_diff
 DiffTensorView<T, A>.store.fwd_diff
-DiffTensorView<T, A>.store.remat
 <T, A>
+DiffTensorView<T, A>.storeOnce.BwdCallable
+DiffTensorView<T, A>.storeOnce.MinimalContext
 DiffTensorView<T, A>.storeOnce.fwd_diff
 <T, int N>
 CoopVec<T, N>.sub.
@@ -778,7 +785,6 @@ tan<T>.BwdCallable
 tan<T>.MinimalContext
 tan<T>.apply_bwd
 tan<T>.bwd_diff
-tan<T>.fwd_diff
 tan<T>.remat
 <T>
 tanh<T, N>.
@@ -791,13 +797,13 @@ tanh<T>.remat
 vector<T,N>.toFloat.BwdCallable
 vector<T,N>.toFloat.MinimalContext
 vector<T,N>.toFloat.apply_bwd
+vector<T,N>.toFloat.fwd_diff
 vector<T,N>.toFloat.remat
 <T, int N, int M>
 transpose<T, N, M>.BwdCallable
 transpose<T, N, M>.MinimalContext
 transpose<T, N, M>.apply_bwd
 transpose<T, N, M>.bwd_diff
-transpose<T, N, M>.fwd_diff
 transpose<T, N, M>.remat
 float16_t
 float32_t

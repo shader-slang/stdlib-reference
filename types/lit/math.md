@@ -5,6 +5,8 @@ layout: stdlib-reference
 
 This category contains the following declarations:
 
+#### [lit\.BwdCallable](bwdcallable-03)
+
 #### [lit\.MinimalContext](minimalcontext-07)
 
 #### [lit\.apply\_bwd](apply_bwd)
@@ -19,6 +21,7 @@ This category contains the following declarations:
 :titlesonly:
 :hidden:
 
+BwdCallable <bwdcallable-03>
 MinimalContext <minimalcontext-07>
 apply_bwd <apply_bwd>
 fwd_diff <fwd_diff>

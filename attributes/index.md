@@ -57,6 +57,7 @@ Slang's Standard Library defines the following attributes:
 - [TorchEntryPoint](torchentrypoint-05a)
 - [TreatAsDifferentiable](treatasdifferentiable-057)
 - [UnscopedEnum](unscopedenum-08)
+- [ValueTypeOnly](valuetypeonly-059)
 - [WaveSize](wavesize-04)
 - [allow](allow)
 - [allow\_uav\_condition](allow_uav_condition)
@@ -165,6 +166,7 @@ Specialize <specialize-0>
 TorchEntryPoint <torchentrypoint-05a>
 TreatAsDifferentiable <treatasdifferentiable-057>
 UnscopedEnum <unscopedenum-08>
+ValueTypeOnly <valuetypeonly-059>
 WaveSize <wavesize-04>
 allow <allow>
 allow_uav_condition <allow_uav_condition>
