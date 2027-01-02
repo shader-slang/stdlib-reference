@@ -77,7 +77,10 @@ Requires capability: `metallib_3_2`.
 Available in all stages.
 
 Requires capability: `SPV_KHR_non_semantic_info`.
-#### llvm
+#### cpu_kernel_llvm
+Available in all stages.
+
+#### cpu_host_llvm
 Available in all stages.
 
 #### slangvm

@@ -51,7 +51,10 @@ Available in `compute` stage only.
 #### slangvm
 Available in `compute` stage only.
 
-#### llvm
+#### cpu_kernel_llvm
+Available in `compute` stage only.
+
+#### cpu_host_llvm
 Available in `compute` stage only.
 
 

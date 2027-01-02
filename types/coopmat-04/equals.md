@@ -44,12 +44,12 @@ Available in all stages.
 #### cuda
 Available in all stages.
 
+#### metal
+Available in all stages.
+
 #### spirv
 Available in all stages.
 
 Requires capabilities: `SPV_KHR_non_semantic_info`, `SPV_GOOGLE_user_type`, `spvImageQuery`, `spvImageGatherExtended`, `spvSparseResidency`, `spvMinLod`, `spvBFloat16KHR`, `spvCooperativeMatrixKHR`.
-#### metal
-Available in all stages.
-
 
 
